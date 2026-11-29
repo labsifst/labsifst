@@ -19,10 +19,10 @@ Here are some ideas to get you started:
 
 <div align="center">
 
-<img alt="GitHub Stats" src="https://github-readme-stats.shion.dev/api?username=umaraziz01&theme=transparent&hide_border=false&include_all_commits=true&count_private=true" />
-<img alt="Top Languages" src="https://github-readme-stats.shion.dev/api/top-langs/?username=umaraziz01&theme=transparent&hide_border=false&include_all_commits=true&count_private=true&layout=compact" />
+<img alt="GitHub Stats" src="https://github-readme-stats.shion.dev/api?username=labsifst&theme=transparent&hide_border=false&include_all_commits=true&count_private=true" />
+<img alt="Top Languages" src="https://github-readme-stats.shion.dev/api/top-langs/?username=labsifst&theme=transparent&hide_border=false&include_all_commits=true&count_private=true&layout=compact" />
 
-<img alt="GitHub Streak" src="https://streak-stats.demolab.com/?user=umaraziz01&theme=transparent&hide_border=false" />
+<img alt="GitHub Streak" src="https://streak-stats.demolab.com/?user=labsifst&theme=transparent&hide_border=false" />
 
 </div>
 
@@ -30,7 +30,7 @@ Here are some ideas to get you started:
 
 <div align="center">
 
-![](https://github-profile-trophy.vercel.app/?username=umaraziz01&theme=radical&no-frame=false&no-bg=false&margin-w=4)
+![](https://github-profile-trophy.vercel.app/?username=labsifst&theme=radical&no-frame=false&no-bg=false&margin-w=4)
 
 </div>
 
@@ -38,7 +38,7 @@ Here are some ideas to get you started:
 
 <div align="center">
 
-![](https://github-contributor-stats.vercel.app/api?username=umaraziz01&limit=5&theme=dark&combine_all_yearly_contributions=true)
+![](https://github-contributor-stats.vercel.app/api?username=labsifst&limit=5&theme=dark&combine_all_yearly_contributions=true)
 
 
 </div>
