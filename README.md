@@ -22,7 +22,7 @@ Here are some ideas to get you started:
 <img alt="GitHub Stats" src="https://github-readme-stats.shion.dev/api?username=labsifst&theme=transparent&hide_border=false&include_all_commits=true&count_private=true" />
 <img alt="Top Languages" src="https://github-readme-stats.shion.dev/api/top-langs/?username=labsifst&theme=transparent&hide_border=false&include_all_commits=true&count_private=true&layout=compact" />
 
-<img alt="GitHub Streak" src="https://streak-stats.demolab.com/?user=labsifst&theme=transparent&hide_border=false" />
+<!-- <img alt="GitHub Streak" src="https://streak-stats.demolab.com/?user=labsifst&theme=transparent&hide_border=false" /> -->
 
 </div>
 
